@@ -1,6 +1,6 @@
 cask "mouse2agent" do
-  version "0.4.2"
-  sha256 "dcf6c7848f7bdde719f77fcf35384e861ffbd5a66aa75a43d3c635765abd80e2"
+  version "0.4.3"
+  sha256 "2936bef7e8b371c7be06d19e2976355b73d03b6cbc53902b410a1142bc80deb1"
 
   url "https://mouse2agent.com/download/mouse2agent-#{version}-macos.dmg"
   name "Mouse2Agent"
